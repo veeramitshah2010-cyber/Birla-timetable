@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <img src="logo.png" class="logo" alt="Logo">
+
+    <div id="adminLogin">
+
+        <h2>Admin Login</h2>
+
+        <input type="password" id="adminPassword" placeholder="Admin Password">
+
+        <button onclick="adminLogin()">Login</button>
+
+    </div>
+
+    <div id="adminPanel" style="display:none;">
+
+        <h2>Daily Menu</h2>
+
+        <textarea id="menuText" rows="8" placeholder="Enter today's menu"></textarea>
+
+        <button onclick="saveMenu()">Send Menu</button>
+
+        <h2>Registered Users</h2>
+
+        <div id="usersList"></div>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
+```

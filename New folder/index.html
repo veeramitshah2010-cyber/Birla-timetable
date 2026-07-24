@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Timetable</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    color:white;
+    margin-bottom:20px;
+}
+
+.days{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:center;
+    margin-bottom:25px;
+}
+
+.day-btn{
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:white;
+    font-weight:bold;
+}
+
+.day-btn.active{
+    background:#ffcc00;
+}
+
+.schedule{
+    display:none;
+}
+
+.schedule.active{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.card{
+    background:white;
+    padding:18px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card h3{
+    color:#333;
+    margin-bottom:10px;
+}
+
+.card p{
+    margin:6px 0;
+}
+
+.join-btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 15px;
+    background:#667eea;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.join-btn:hover{
+    background:#5567d8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📚 Weekly Timetable</h1>
+
+<div class="days">
+<button class="day-btn active" onclick="showDay('monday',this)">Monday</button>
+<button class="day-btn" onclick="showDay('tuesday',this)">Tuesday</button>
+<button class="day-btn" onclick="showDay('wednesday',this)">Wednesday</button>
+<button class="day-btn" onclick="showDay('thursday',this)">Thursday</button>
+<button class="day-btn" onclick="showDay('friday',this)">Friday</button>
+</div>
+
+<!-- Monday -->
+<div id="monday" class="schedule active">
+
+<div class="card">
+<h3>Science</h3>
+<p>🕒 10:10 AM – 10:50 AM</p>
+<p>👤 Sahithi Sai</p>
+<a class="join-btn" target="_blank"
+href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a>
+</div>
+
+<div class="card">
+<h3>English</h3>
+<p>🕒 11:10 AM – 11:50 AM</p>
+<p>👤 Shubhi Tiwari</p>
+<a class="join-btn" target="_blank"
+href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a>
+</div>
+
+<div class="card">
+<h3>Maths</h3>
+<p>🕒 12:00 PM – 12:40 PM</p>
+<p>👤 Afsha Khalid</p>
+<a class="join-btn" target="_blank"
+href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a>
+</div>
+
+<div class="card">
+<h3>Psychology</h3>
+<p>🕒 12:50 PM – 01:30 PM</p>
+<p>👤 Ritu Saggar</p>
+<a class="join-btn" target="_blank"
+href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a>
+</div>
+
+<div class="card">
+<h3>Business Studies</h3>
+<p>🕒 01:50 PM – 02:30 PM</p>
+<p>👤 Parul Sethi</p>
+<a class="join-btn" target="_blank"
+href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a>
+</div>
+
+</div>
+
+<!-- Tuesday -->
+<div id="tuesday" class="schedule">
+<div class="card"><h3>Science</h3><p>🕒 10:10 AM – 10:50 AM</p><p>👤 Sahithi Sai</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Social Studies</h3><p>🕒 11:10 AM – 11:50 AM</p><p>👤 Swagata Ghosh</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Psychology</h3><p>🕒 12:00 PM – 12:40 PM</p><p>👤 Ritu Saggar</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>English</h3><p>🕒 12:50 PM – 01:30 PM</p><p>👤 Shubhi Tiwari</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Business Studies</h3><p>🕒 01:50 PM – 02:30 PM</p><p>👤 Parul Sethi</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+</div>
+
+<!-- Wednesday -->
+<div id="wednesday" class="schedule">
+<div class="card"><h3>Social Studies</h3><p>🕒 10:10 AM – 10:50 AM</p><p>👤 Swagata Ghosh</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Maths</h3><p>🕒 11:10 AM – 11:50 AM</p><p>👤 Afsha Khalid</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Science</h3><p>🕒 12:00 PM – 12:40 PM</p><p>👤 Sahithi Sai</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Hindi</h3><p>🕒 12:50 PM – 01:30 PM</p><p>👤 Shabnam Shaikh</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Business Studies</h3><p>🕒 01:50 PM – 02:30 PM</p><p>👤 Parul Sethi</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+</div>
+
+<!-- Thursday -->
+<div id="thursday" class="schedule">
+<div class="card"><h3>Maths</h3><p>🕒 9:20 AM – 10:00 AM</p><p>👤 Afsha Khalid</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Hindi</h3><p>🕒 10:10 AM – 10:50 AM</p><p>👤 Shabnam Shaikh</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Maths</h3><p>🕒 11:10 AM – 11:50 AM</p><p>👤 Afsha Khalid</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>English</h3><p>🕒 12:50 PM – 01:30 PM</p><p>👤 Shubhi Tiwari</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Science</h3><p>🕒 01:50 PM – 02:30 PM</p><p>👤 Sahithi Sai</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+</div>
+
+<!-- Friday -->
+<div id="friday" class="schedule">
+<div class="card"><h3>Hindi</h3><p>🕒 10:10 AM – 10:50 AM</p><p>👤 Shabnam Shaikh</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Social Studies</h3><p>🕒 11:10 AM – 11:50 AM</p><p>👤 Swagata Ghosh</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Psychology</h3><p>🕒 12:00 PM – 12:40 PM</p><p>👤 Ritu Saggar</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>Business Studies</h3><p>🕒 12:50 PM – 01:30 PM</p><p>👤 Parul Sethi</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+<div class="card"><h3>English</h3><p>🕒 01:50 PM – 02:30 PM</p><p>👤 Shubhi Tiwari</p><a class="join-btn" target="_blank" href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1">Join Class</a></div>
+</div>
+
+</div>
+
+<script>
+function showDay(day, btn) {
+    document.querySelectorAll('.schedule').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.day-btn').forEach(b => b.classList.remove('active'));
+
+    document.getElementById(day).classList.add('active');
+    if (btn) btn.classList.add('active');
+}
+
+// Automatically show today's timetable
+function showToday() {
+    const days = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"];
+    const today = days[new Date().getDay()];
+
+    // If Sunday or Saturday, show Monday (optional)
+    const selectedDay = document.getElementById(today) ? today : "monday";
+
+    const btn = [...document.querySelectorAll(".day-btn")]
+        .find(b => b.textContent.trim().toLowerCase() === selectedDay);
+
+    showDay(selectedDay, btn);
+}
+
+// Show today's schedule when the page loads
+showToday();
+
+// Check every minute and update automatically if the day changes
+setInterval(showToday, 60000);
+</script>
+
+</body>
+</html>
