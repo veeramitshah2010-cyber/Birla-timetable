@@ -191,13 +191,33 @@ href="https://us06web.zoom.us/j/96007798372?pwd=yAlGj2CsyYiEJRNWA6qKeaSFOe9SEo.1
 </div>
 
 <script>
-function showDay(day,btn){
-document.querySelectorAll('.schedule').forEach(s=>s.classList.remove('active'));
-document.querySelectorAll('.day-btn').forEach(b=>b.classList.remove('active'));
+function showDay(day, btn) {
+    document.querySelectorAll('.schedule').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.day-btn').forEach(b => b.classList.remove('active'));
 
-document.getElementById(day).classList.add('active');
-btn.classList.add('active');
+    document.getElementById(day).classList.add('active');
+    if (btn) btn.classList.add('active');
 }
+
+// Automatically show today's timetable
+function showToday() {
+    const days = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"];
+    const today = days[new Date().getDay()];
+
+    // If Sunday or Saturday, show Monday (optional)
+    const selectedDay = document.getElementById(today) ? today : "monday";
+
+    const btn = [...document.querySelectorAll(".day-btn")]
+        .find(b => b.textContent.trim().toLowerCase() === selectedDay);
+
+    showDay(selectedDay, btn);
+}
+
+// Show today's schedule when the page loads
+showToday();
+
+// Check every minute and update automatically if the day changes
+setInterval(showToday, 60000);
 </script>
 
 </body>
